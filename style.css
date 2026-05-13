@@ -1,0 +1,46 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 1320px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.title , .info {
+    text-align: center;
+}
+
+.title {
+    color: #132238;
+    font-size: 48px;
+}
+
+.info {
+    color: #87909D;
+    font-size: 18px;
+    margin-top: 24px;
+}
+
+.portfolio-card {
+    width: 424px;
+    border-radius: 20px;
+    border: none;
+    transition: all 0.5s linear;
+}
+
+.portfolio-card:hover {
+    box-shadow: 2px 2px 20px blue;
+}
+
+.portfolio-card img {
+    width: 100%;
+}
+
+.portfolio-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
